@@ -1,46 +1,71 @@
-# Getting Started with Create React App
+# Task Time Tracker
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React-based task management application that helps you track time spent on different tasks. This application allows you to create tasks, start/pause timers for each task, track time spent, and visualize your productivity through a dashboard.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- **Task Creation**: Add new tasks with custom names
+- **Timer Functionality**: Start/pause timers for individual tasks
+- **Time Tracking**: Automatically track time spent on each task
+- **Task Management**: Mark tasks as complete or delete them
+- **Productivity Dashboard**: Visualize your task completion and time spent
+- **Local Storage**: All tasks are saved in your browser's local storage
+- **Responsive Design**: Works well on both desktop and mobile devices
 
-### `npm start`
+## How to Use
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+1. **Add a Task**: Enter a task name in the input field and click "Add Task"
+2. **Track Time**: Click the "Start" button next to a task to begin timing
+3. **Pause Timer**: Click "Pause" to stop the timer for a task
+4. **Complete Task**: Click "Complete" when you finish a task
+5. **Delete Task**: Click "Delete" to remove a task
+6. **View Dashboard**: Switch to the Dashboard tab to see productivity statistics
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## Dashboard Metrics
 
-### `npm test`
+- **Total Time Tracked**: Sum of time spent on all tasks
+- **Tasks Completed**: Number of tasks marked as complete
+- **Active Tasks**: Number of tasks still in progress
+- **Completion Rate**: Percentage of tasks completed
+- **Task Breakdown**: List of tasks sorted by time spent
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Technical Details
 
-### `npm run build`
+- Built with React and TypeScript
+- Uses React hooks for state management
+- Implements local storage for data persistence
+- Responsive design with CSS Grid and Flexbox
+- Component-based architecture
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Project Structure
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```
+src/
+├── components/
+│   ├── TaskManager.tsx
+│   ├── TaskForm.tsx
+│   ├── TaskList.tsx
+│   ├── TaskItem.tsx
+│   ├── TaskTimer.tsx
+│   └── TaskDashboard.tsx
+├── types/
+│   └── Task.ts
+├── App.tsx
+├── App.css
+└── index.tsx
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Installation and Setup
 
-### `npm run eject`
+1. Clone or download the project
+2. Run `npm install` to install dependencies
+3. Run `npm start` to start the development server
+4. Open `http://localhost:3000` in your browser
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## Browser Compatibility
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+The application works in all modern browsers that support React and localStorage.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+## License
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+This project is open source and available under the MIT License.
